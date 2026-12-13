@@ -2,7 +2,7 @@
 
 A web app that uses computer vision to identify everyday objects from an image and tell you whether they are **Recyclable**, **Non-Recyclable** or **Organic**. Upload or capture a photo, and the app returns the detected objects, their classification, and an annotated image with colour-coded bounding boxes.
 
-**Live demo:** [recyclopedia-xi.vercel.app](https://recyclopedia-xi.vercel.app)
+
 
 ---
 
